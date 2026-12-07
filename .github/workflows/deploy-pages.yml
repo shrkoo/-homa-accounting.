@@ -36,4 +36,4 @@ jobs:
         run: |
           npx --yes wrangler@4 pages deploy /tmp/homa-pages --project-name homa-accounting --branch work/global-auth-redesign
 
-# Trigger a fresh preview deployment after Pages environment configuration.
+# Trigger a fresh preview deployment after Google sign-in configuration.
