@@ -1,0 +1,37 @@
+name: Deploy Homa Accounting Preview to Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - work/global-auth-redesign
+    paths:
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout deployment branch
+        uses: actions/checkout@v4
+        with:
+          ref: work/global-auth-redesign
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare Pages directory
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/homa-pages
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='.wrangler/' --exclude='node_modules/' ./ /tmp/homa-pages/
+      - name: Deploy Preview branch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 59a14c21b0d6235ebe54a7974838c10c
+        run: |
+          npx --yes wrangler@4 pages deploy /tmp/homa-pages --project-name homa-accounting --branch work/global-auth-redesign
