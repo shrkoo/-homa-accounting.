@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "locale": "fr",
+    "direction": "ltr",
+    "status": "needs-review",
+    "needsReview": true
+  },
+  "brand": {
+    "tagline": "L’intelligence dans chaque décision financière"
+  },
+  "login": {
+    "kicker": "HEUREUX DE VOUS REVOIR",
+    "title": "Connexion à votre compte",
+    "description": "Saisissez les informations de votre compte pour continuer.",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Saisissez votre mot de passe",
+    "remember": "Se souvenir de moi",
+    "forgot": "Mot de passe oublié ?",
+    "submit": "Se connecter",
+    "noAccount": "Vous n’avez pas de compte ?",
+    "create": "Créer un compte"
+  },
+  "register": {
+    "kicker": "COMMENÇONS",
+    "title": "Créer votre compte",
+    "description": "Saisissez vos informations pour créer votre compte Homa.",
+    "name": "Nom complet",
+    "namePlaceholder": "Prénom et nom",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "10 caractères minimum, avec lettres et chiffres",
+    "confirm": "Confirmer le mot de passe",
+    "confirmPlaceholder": "Saisissez à nouveau votre mot de passe",
+    "continue": "Continuer vers le choix du pays",
+    "already": "Vous avez déjà un compte ?",
+    "signIn": "Se connecter",
+    "step1": "Étape 1 sur 2",
+    "step2": "Étape 2 sur 2"
+  },
+  "country": {
+    "kicker": "PRÉFÉRENCES RÉGIONALES",
+    "title": "Choisir votre pays",
+    "description": "Vos préférences régionales seront proposées automatiquement.",
+    "label": "Pays",
+    "placeholder": "Rechercher un pays",
+    "choose": "Choisir un pays",
+    "search": "Rechercher par nom ou code du pays",
+    "suggested": "Suggestion pour votre appareil",
+    "all": "Tous les pays",
+    "language": "Langue de l’application",
+    "currency": "Devise",
+    "calendar": "Calendrier",
+    "timezone": "Fuseau horaire",
+    "numbering": "Système de numération",
+    "back": "Retour",
+    "create": "Créer un compte",
+    "close": "Fermer",
+    "initialPrompt": "Choisissez un pays pour commencer."
+  },
+  "forgot": {
+    "kicker": "RÉCUPÉRATION DU COMPTE",
+    "title": "Mot de passe oublié",
+    "description": "Un code de récupération à usage unique sera envoyé à votre adresse e-mail.",
+    "email": "Adresse e-mail",
+    "submit": "Envoyer le code",
+    "back": "Retour à la connexion"
+  },
+  "verify": {
+    "kicker": "ENCORE UNE ÉTAPE",
+    "title": "Vérifier votre e-mail",
+    "description": "Saisissez le code à six chiffres envoyé par e-mail.",
+    "code": "Code de vérification",
+    "submit": "Vérifier l’e-mail",
+    "resend": "Renvoyer le code"
+  },
+  "reset": {
+    "kicker": "SÉCURITÉ DU COMPTE",
+    "title": "Choisir un nouveau mot de passe",
+    "description": "Saisissez le code de récupération et votre nouveau mot de passe.",
+    "code": "Code de récupération",
+    "password": "Nouveau mot de passe",
+    "submit": "Enregistrer le nouveau mot de passe"
+  },
+  "settings": {
+    "title": "Préférences régionales",
+    "description": "Modifiez séparément la langue, la devise, le calendrier et les chiffres.",
+    "country": "Pays",
+    "language": "Langue",
+    "currency": "Devise",
+    "calendar": "Calendrier",
+    "timezone": "Fuseau horaire",
+    "numbering": "Système de numération",
+    "save": "Enregistrer les préférences",
+    "confirmCountry": "Confirmer le pays et appliquer les réglages par défaut",
+    "logout": "Se déconnecter",
+    "welcome": "Bienvenue",
+    "ready": "Votre compte est prêt.",
+    "kicker": "PARAMÈTRES DU COMPTE",
+    "setupNotice": "Confirmez votre pays pour enregistrer ses paramètres régionaux par défaut."
+  },
+  "general": {
+    "secure": "Espace de compte sécurisé",
+    "privacy": "Votre confidentialité et la sécurité de vos données sont prioritaires",
+    "symbol": "Symbole",
+    "gregorian": "Grégorien",
+    "persian": "Persan",
+    "ummalqura": "Islamique (Umm al-Qura)",
+    "toman": "toman iranien",
+    "rial": "rial iranien (IRR)",
+    "privacyNote": "Vos informations servent uniquement à fournir les services du compte.",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "currencyUnit": "Unité d’affichage de la devise"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire.",
+    "invalidEmail": "Saisissez une adresse e-mail valide.",
+    "passwordPolicy": "Utilisez au moins 10 caractères, avec une lettre et un chiffre.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas.",
+    "invalidCode": "Saisissez le code à six chiffres.",
+    "countryRequired": "Choisissez un pays valide.",
+    "emailConfig": "L’envoi d’e-mails n’est pas encore configuré.",
+    "emailFailed": "L’e-mail n’a pas pu être envoyé. Réessayez plus tard.",
+    "generic": "La demande n’a pas abouti. Veuillez réessayer."
+  },
+  "messages": {
+    "emailSent": "Un code de vérification a été envoyé à votre adresse e-mail.",
+    "verified": "Votre adresse e-mail a été vérifiée.",
+    "resetSent": "Si un compte vérifié existe pour cette adresse, un code de récupération a été envoyé.",
+    "passwordChanged": "Votre mot de passe a été modifié. Vous pouvez vous connecter.",
+    "saved": "Vos préférences ont été enregistrées.",
+    "countryDefaults": "Changer de pays réinitialise les préférences régionales selon les réglages du nouveau pays. Continuer ?",
+    "retry": "Réessayer",
+    "privacy": "Votre confidentialité est respectée.",
+    "loading": "Traitement…"
+  },
+  "regional": {
+    "dateFormat": "Format de date",
+    "numberFormat": "Format des nombres"
+  }
+}

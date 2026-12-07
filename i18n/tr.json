@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "locale": "tr",
+    "direction": "ltr",
+    "status": "needs-review",
+    "needsReview": true
+  },
+  "brand": {
+    "tagline": "Her finansal kararda akıllı yaklaşım"
+  },
+  "login": {
+    "kicker": "YENİDEN HOŞ GELDİNİZ",
+    "title": "Hesabınıza giriş yapın",
+    "description": "Devam etmek için hesap bilgilerinizi girin.",
+    "email": "E-posta adresi",
+    "password": "Şifre",
+    "passwordPlaceholder": "Şifrenizi girin",
+    "remember": "Beni hatırla",
+    "forgot": "Şifrenizi mi unuttunuz?",
+    "submit": "Giriş yap",
+    "noAccount": "Hesabınız yok mu?",
+    "create": "Hesap oluştur"
+  },
+  "register": {
+    "kicker": "BAŞLAYALIM",
+    "title": "Hesabınızı oluşturun",
+    "description": "Homa hesabınızı oluşturmak için bilgilerinizi girin.",
+    "name": "Ad soyad",
+    "namePlaceholder": "Adınız ve soyadınız",
+    "email": "E-posta adresi",
+    "password": "Şifre",
+    "passwordPlaceholder": "En az 10 karakter; harf ve rakam içermeli",
+    "confirm": "Şifreyi doğrulayın",
+    "confirmPlaceholder": "Şifrenizi yeniden girin",
+    "continue": "Ülke seçimine geç",
+    "already": "Zaten hesabınız var mı?",
+    "signIn": "Giriş yap",
+    "step1": "1. adım / 2",
+    "step2": "2. adım / 2"
+  },
+  "country": {
+    "kicker": "BÖLGESEL AYARLAR",
+    "title": "Ülkenizi seçin",
+    "description": "Bölgesel ayarlarınız otomatik olarak önerilir.",
+    "label": "Ülke",
+    "placeholder": "Ülke ara",
+    "choose": "Ülke seçin",
+    "search": "Ülke adı veya koduyla arayın",
+    "suggested": "Cihazınız için önerilen",
+    "all": "Tüm ülkeler",
+    "language": "Uygulama dili",
+    "currency": "Para birimi",
+    "calendar": "Takvim",
+    "timezone": "Saat dilimi",
+    "numbering": "Rakam sistemi",
+    "back": "Geri",
+    "create": "Hesap oluştur",
+    "close": "Kapat",
+    "initialPrompt": "Başlamak için bir ülke seçin."
+  },
+  "forgot": {
+    "kicker": "HESAP KURTARMA",
+    "title": "Şifremi unuttum",
+    "description": "E-postanıza tek kullanımlık bir kod ve kurtarma bağlantısı gönderilecek.",
+    "email": "E-posta adresi",
+    "submit": "Kurtarma kodu gönder",
+    "back": "Girişe dön"
+  },
+  "verify": {
+    "kicker": "SON BİR ADIM",
+    "title": "E-postanızı doğrulayın",
+    "description": "E-postanıza gönderilen altı haneli kodu girin.",
+    "code": "Doğrulama kodu",
+    "submit": "E-postayı doğrula",
+    "resend": "Kodu yeniden gönder"
+  },
+  "reset": {
+    "kicker": "HESAP GÜVENLİĞİ",
+    "title": "Yeni şifre belirleyin",
+    "description": "Kurtarma kodunu ve yeni şifrenizi girin.",
+    "code": "Kurtarma kodu",
+    "password": "Yeni şifre",
+    "submit": "Yeni şifreyi kaydet"
+  },
+  "settings": {
+    "title": "Bölgesel ayarlar",
+    "description": "Dil, para birimi, takvim ve rakamları ayrı ayrı değiştirebilirsiniz.",
+    "country": "Ülke",
+    "language": "Dil",
+    "currency": "Para birimi",
+    "calendar": "Takvim",
+    "timezone": "Saat dilimi",
+    "numbering": "Rakam sistemi",
+    "save": "Ayarları kaydet",
+    "confirmCountry": "Ülkeyi onayla ve varsayılan ayarları uygula",
+    "logout": "Çıkış yap",
+    "welcome": "Hoş geldiniz",
+    "ready": "Hesabınız hazır.",
+    "kicker": "HESAP AYARLARI",
+    "setupNotice": "Bölgesel varsayılanları kaydetmek için ülkenizi onaylayın."
+  },
+  "general": {
+    "secure": "Güvenli hesap alanı",
+    "privacy": "Gizliliğiniz ve verileriniz önceliğimizdir",
+    "symbol": "Simge",
+    "gregorian": "Miladi",
+    "persian": "Celali",
+    "ummalqura": "Hicri (Ümmü'l-Kura)",
+    "toman": "Tümen",
+    "rial": "Riyal (IRR)",
+    "privacyNote": "Bilgileriniz yalnızca hesap hizmetlerini sunmak için kullanılır.",
+    "showPassword": "Şifreyi göster",
+    "hidePassword": "Şifreyi gizle",
+    "currencyUnit": "Para birimi gösterim birimi"
+  },
+  "errors": {
+    "required": "Bu alan zorunludur.",
+    "invalidEmail": "Geçerli bir e-posta adresi girin.",
+    "passwordPolicy": "En az 10 karakter kullanın; harf ve rakam içersin.",
+    "passwordMismatch": "Şifreler eşleşmiyor.",
+    "invalidCode": "Altı haneli kodu girin.",
+    "countryRequired": "Geçerli bir ülke seçin.",
+    "emailConfig": "E-posta gönderimi henüz yapılandırılmadı.",
+    "emailFailed": "E-posta gönderilemedi. Daha sonra yeniden deneyin.",
+    "generic": "İstek tamamlanamadı. Yeniden deneyin."
+  },
+  "messages": {
+    "emailSent": "Doğrulama kodu e-posta adresinize gönderildi.",
+    "verified": "E-posta adresiniz doğrulandı.",
+    "resetSent": "Bu e-postayla doğrulanmış bir hesap varsa kurtarma kodu gönderildi.",
+    "passwordChanged": "Şifreniz değiştirildi. Şimdi giriş yapabilirsiniz.",
+    "saved": "Ayarlarınız kaydedildi.",
+    "countryDefaults": "Ülkeyi değiştirmek bölgesel ayarları yeni ülkenin varsayılanlarına döndürür. Devam edilsin mi?",
+    "retry": "Yeniden dene",
+    "privacy": "Gizliliğinize saygı duyuyoruz.",
+    "loading": "İşleniyor…"
+  },
+  "regional": {
+    "dateFormat": "Tarih biçimi",
+    "numberFormat": "Sayı biçimi"
+  }
+}
