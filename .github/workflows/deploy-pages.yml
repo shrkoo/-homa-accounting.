@@ -35,3 +35,5 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: 59a14c21b0d6235ebe54a7974838c10c
         run: |
           npx --yes wrangler@4 pages deploy /tmp/homa-pages --project-name homa-accounting --branch work/global-auth-redesign
+
+# Trigger a fresh preview deployment after Pages environment configuration.
